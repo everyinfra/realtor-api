@@ -1,10 +1,14 @@
 # Realtor API
 
+> **This repo has moved to [maps-travel-scraper-api/realtor](https://github.com/everyinfra/maps-travel-scraper-api/tree/main/realtor).** It is archived and no longer updated.
+>
+> **已并入 [maps-travel-scraper-api/realtor](https://github.com/everyinfra/maps-travel-scraper-api/tree/main/realtor)**，这个仓不再更新。
+
 [English](#english) · [中文](#中文)
 
 ## English
 
-This repo reads public Realtor data with Python or curl. You can search listings by ZIP code or city, read a listing's details, and find agents in a city. You need one EveryInfra API key. You do not need a Realtor account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 3 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls and empty results are not charged. The EveryInfra Realtor API has 3 capabilities, all listed on the platform page: <https://everyinfra.com/en/realtor-api?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=en_intro>
+This repo reads public Realtor data with Python or curl. You can search listings by ZIP code or city, read a listing's details, and find agents in a city. You need one EveryInfra API key. You do not need a Realtor account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 3 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls are not charged. The EveryInfra Realtor API has 3 capabilities, all listed on the platform page: <https://everyinfra.com/en/realtor-api?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -69,10 +73,9 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `property_detail` | $1.39 |
 | `search` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
+- Billing is per call, about $0.0014 each. Failed calls, parameter errors, and authentication failures are not charged.
 - `property_search` is billed by the rows you ask for: every 20 rows count as one call, and blocks that come back with no rows are not charged.
 - `search` is billed by the rows you ask for: every 100 rows count as one call, and blocks that come back with no rows are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=en_pricing>
 
 ### Fields
 
@@ -175,7 +178,7 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $1.39 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=en_faq>
+Billing is per call, from $1.39 per 1,000 calls. Failed calls, parameter errors, and authentication failures are not charged.
 
 **Can I connect the Realtor API to Claude or Cursor?**
 
@@ -207,7 +210,7 @@ Before release, we ran the 3 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Realtor 公开数据：按邮编或城市搜房源，读房源详情，按城市找经纪人。只需一把 EveryInfra API Key，不用 Realtor 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 3 个能力每千次 $1.39（每次约 $0.0014），失败和空结果不收费。Realtor 共 3 个能力：<https://everyinfra.com/realtor-api?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=zh_intro>
+本仓库用 Python 或 curl 读 Realtor 公开数据：按邮编或城市搜房源，读房源详情，按城市找经纪人。只需一把 EveryInfra API Key，不用 Realtor 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 3 个能力每千次 $1.39（每次约 $0.0014），失败不收费。Realtor 共 3 个能力：<https://everyinfra.com/realtor-api?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -272,10 +275,9 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 房源详情 | `property_detail` | $1.39 |
 | 关键词搜索 | `search` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014；失败、空结果、参数错误和鉴权失败都不收费。
+- 按调用次数计费，每次约 $0.0014；失败、参数错误和鉴权失败都不收费。
 - `property_search` 按要的条数计费，每 20 条算一次调用，没返回数据的部分不收费。
 - `search` 按要的条数计费，每 100 条算一次调用，没返回数据的部分不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=zh_pricing>
 
 ### 返回字段
 
@@ -378,7 +380,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $1.39 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=realtor-api&utm_content=zh_faq>
+按调用次数计费，每千次 $1.39 起。失败、参数错误和鉴权失败都不收费。
 
 **能把 Realtor 接口接进 Claude、Cursor 吗？**
 
